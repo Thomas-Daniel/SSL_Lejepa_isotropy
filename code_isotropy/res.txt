@@ -1,0 +1,61 @@
+
+
+dinov3-vits16-pretrain-lvd1689m
+
+--- Starting Audit of 10000 samples (Dim: 384) ---
+EP (Identity): 2357.4114
+EP (Shape Only): 2.2510
+IsoScore: 0.3206
+Avg Cosine Sim: 0.1652
+Effective Rank: 326.0812
+Power Law Alpha: 0.7315
+Linear Acc: 0.7995
+kNN Acc: 0.7400
+
+dinov3-vitb16-pretrain-lvd1689m
+
+--- Starting Audit of 10000 samples (Dim: 768) ---
+EP (Identity): 1608.2544
+EP (Shape Only): 2.3609
+IsoScore: 0.2484
+Avg Cosine Sim: 0.1050
+Effective Rank: 626.0748
+Power Law Alpha: 0.8040
+Linear Acc: 0.8590
+kNN Acc: 0.8120
+
+dinov3-vitl16-pretrain-lvd1689m
+
+--- Starting Audit of 10000 samples (Dim: 1024) ---
+EP (Identity): 1888.0386
+EP (Shape Only): 3.0822
+IsoScore: 0.2160
+Avg Cosine Sim: 0.0635
+Effective Rank: 821.7634
+Power Law Alpha: 0.8581
+Linear Acc: 0.9160
+kNN Acc: 0.8935
+
+dinov3-convnext-base-pretrain-lvd1689m
+
+--- Starting Audit of 10000 samples (Dim: 1024) ---
+EP (Identity): 1050.2427
+EP (Shape Only): 10.1811
+IsoScore: 0.1460
+Avg Cosine Sim: 0.1040
+Effective Rank: 790.8724
+Power Law Alpha: 0.9774
+Linear Acc: 0.8510
+kNN Acc: 0.8105
+
+dinov3-convnext-large-pretrain-lvd1689m
+
+--- Starting Audit of 10000 samples (Dim: 1536) ---
+EP (Identity): 1033.2072
+EP (Shape Only): 7.6589
+IsoScore: 0.0998
+Avg Cosine Sim: 0.1489
+Effective Rank: 1129.7653
+Power Law Alpha: 1.0333
+Linear Acc: 0.8735
+kNN Acc: 0.8270
